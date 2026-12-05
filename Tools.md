@@ -51,10 +51,43 @@
 
 🟢 [Video Convertor](https://www.shutterencoder.com/) <br/>
 
-
-
 ---
 ### UI / UX
 
-🟢 [Fluent UI React](https://storybooks.fluentui.dev/react/)
+🟢 [Fluent UI React](https://storybooks.fluentui.dev/react/) <br>
 
+---
+###
+Image Tools
+🟢https://randomwordgenerator.com/picture.php <br>
+🟢https://randomwordgenerator.com/emoji.php<br>
+🟢https://www.code.live/tools/image-clipper<br>
+🟢https://www.code.live/tools/image-converter<br>
+🟢https://www.code.live/tools/image-splitter<br>
+🟢https://www.code.live/tools/pixel-picker<br>
+🟢https://www.code.live/tools/palette-extractor<br>
+🟢https://www.code.live/tools/colour-gradient-generator<br>
+🟢https://www.code.live/tools/random-color-generator<br>
+🟢https://www.code.live/tools/contrast-checker<br>
+🟢https://thispersondoesnotexist.com/<br>
+🟢https://www.code.live/color<br>
+🟢https://www.code.live/tools/svg-icons<br>
+
+---
+###
+Dev Tools
+🟢https://www.code.live/regex<br>
+🟢https://www.code.live/base64<br>
+
+---
+### Text based tools 
+🟢https://randomwordgenerator.com/<br>
+🟢https://randomwordgenerator.com/sentence.php<br>
+🟢https://www.lipsum.com/<br>
+
+---
+### File Generation Tools
+🟢https://www.dummyhub.io/file-generator/<br>
+
+---
+###Other Tools
